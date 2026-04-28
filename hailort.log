@@ -19,3 +19,30 @@
 [2026-04-28 12:00:52.079] [3755] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
 [2026-04-28 12:00:52.101] [3755] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
 [2026-04-28 12:00:53.416] [3755] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 12:20:50.599] [11747] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 12:20:50.622] [11747] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 12:20:51.924] [11747] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 12:27:46.498] [14420] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 12:27:46.522] [14420] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 12:27:47.841] [14420] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 12:39:48.879] [19039] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 12:39:48.903] [19039] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 12:39:50.187] [19039] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 15:06:59.564] [15653] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 15:06:59.621] [15653] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 15:07:05.898] [15653] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 15:17:56.875] [19814] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 15:17:56.899] [19814] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 15:17:58.204] [19814] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 15:25:44.489] [23338] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 15:25:44.511] [23338] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 15:25:45.864] [23338] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 15:26:33.614] [23840] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 15:26:33.638] [23840] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 15:26:34.946] [23840] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 15:28:07.781] [24567] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 15:28:07.804] [24567] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 15:28:09.169] [24567] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 15:29:13.239] [25120] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 15:29:13.262] [25120] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 15:29:14.587] [25120] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
