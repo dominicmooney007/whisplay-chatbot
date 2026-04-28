@@ -1,0 +1,21 @@
+[2026-04-28 11:47:51.734] [2422] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 11:47:51.934] [2422] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 11:47:59.452] [2422] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 11:49:54.411] [2644] [HailoRT] [error] [serializer.cpp:1218] [deserialize_reply] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2) - Failed to generate Speech2Text
+[2026-04-28 11:49:54.411] [2644] [HailoRT] [error] [speech2text.cpp:201] [generate_impl] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2)
+[2026-04-28 11:50:24.494] [2694] [HailoRT] [error] [serializer.cpp:1218] [deserialize_reply] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2) - Failed to generate Speech2Text
+[2026-04-28 11:50:24.494] [2694] [HailoRT] [error] [speech2text.cpp:201] [generate_impl] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2)
+[2026-04-28 11:51:10.260] [2802] [HailoRT] [error] [serializer.cpp:1218] [deserialize_reply] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2) - Failed to generate Speech2Text
+[2026-04-28 11:51:10.260] [2802] [HailoRT] [error] [speech2text.cpp:201] [generate_impl] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2)
+[2026-04-28 11:53:18.007] [2982] [HailoRT] [error] [serializer.cpp:1218] [deserialize_reply] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2) - Failed to generate Speech2Text
+[2026-04-28 11:53:18.007] [2982] [HailoRT] [error] [speech2text.cpp:201] [generate_impl] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2)
+[2026-04-28 11:53:57.508] [3036] [HailoRT] [error] [serializer.cpp:1218] [deserialize_reply] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2) - Failed to generate Speech2Text
+[2026-04-28 11:53:57.509] [3036] [HailoRT] [error] [speech2text.cpp:201] [generate_impl] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2)
+[2026-04-28 11:54:32.213] [3109] [HailoRT] [error] [serializer.cpp:1218] [deserialize_reply] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2) - Failed to generate Speech2Text
+[2026-04-28 11:54:32.214] [3109] [HailoRT] [error] [speech2text.cpp:201] [generate_impl] CHECK_SUCCESS failed with status=HAILO_INVALID_ARGUMENT(2)
+[2026-04-28 11:57:37.100] [3406] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 11:57:37.123] [3406] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 11:57:38.382] [3406] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
+[2026-04-28 12:00:52.079] [3755] [HailoRT] [info] [vdevice.cpp:227] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: ROUND_ROBIN, multi_process_service: false
+[2026-04-28 12:00:52.101] [3755] [HailoRT] [info] [device.cpp:53] [Device] OS Version: Linux 6.12.75+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+[2026-04-28 12:00:53.416] [3755] [HailoRT] [info] [llm.cpp:230] [create_unique] Sending 6 HEF chunks to server
